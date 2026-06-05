@@ -1,16 +1,8 @@
 # RoadSign AI
 
-Projet de Deep Learning de Master 2 consacré à la classification des 43 panneaux
+Projet de Deep Learning consacré à la classification des 43 panneaux
 du jeu de données **GTSRB**. Le projet compare un CNN simple à EfficientNetB0
-fine-tuné, puis expose le meilleur modèle dans une application Streamlit blanc et
-bleu.
-
-## Pourquoi GTSRB ?
-
-- La démo est immédiatement compréhensible et très visuelle.
-- Les 43 classes rendent l'analyse plus riche qu'une classification binaire.
-- Les erreurs et l'incertitude permettent une vraie discussion sur la sécurité.
-- Le sujet se prête à une interface originale de scanner de panneau.
+fine-tuné, puis expose le meilleur modèle dans une application Streamlit.
 
 ## Structure
 
