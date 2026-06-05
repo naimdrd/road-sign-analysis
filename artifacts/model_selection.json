@@ -1,0 +1,4 @@
+{
+  "model_name": "CNN simple",
+  "model_file": "simple_cnn.keras"
+}

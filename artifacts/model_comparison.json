@@ -1,0 +1,19 @@
+[
+  {
+    "Modèle": "CNN simple",
+    "Accuracy": 0.9606492478226445,
+    "Macro F1": 0.9456714586381594,
+    "Paramètres": "116k",
+    "Fichier": "simple_cnn.keras",
+    "Décision": "Retenu"
+  },
+  {
+    "Modèle": "EfficientNetB0 fine-tuné",
+    "Accuracy": 0.7350752177355503,
+    "Macro F1": 0.6538185306783568,
+    "Paramètres": "4M+",
+    "Fichier": "gtsrb_best.keras",
+    "Décision": "Écarté"
+  }
+]
+

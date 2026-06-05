@@ -52,6 +52,8 @@ p, li { color: #42526a; }
   border: 1px solid var(--line); border-radius: 1.2rem; background: rgba(255,255,255,.92);
   padding: 1.15rem 1.25rem; box-shadow: 0 12px 32px rgba(31,76,133,.06);
 }
+.metric-card { min-height: 7.1rem; }
+.info-card { min-height: 9rem; }
 .metric-card .value { font-size: 1.85rem; font-weight: 850; color: var(--blue); }
 .metric-card .label { font-size: .77rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
 .metric-card .hint { font-size: .75rem; color: #94a3b8; margin-top: .25rem; }
@@ -74,3 +76,18 @@ p, li { color: #42526a; }
   border: 1.5px dashed #93c5fd; background: rgba(255,255,255,.72); border-radius: 1.2rem;
 }
 
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--line); border-radius: 1rem; overflow: hidden;
+  box-shadow: 0 10px 24px rgba(31,76,133,.05);
+}
+
+.stTabs [data-baseweb="tab-list"] {
+  gap: .5rem; background: #ffffff; border: 1px solid var(--line);
+  border-radius: 1rem; padding: .35rem;
+}
+.stTabs [data-baseweb="tab"] {
+  border-radius: .75rem; color: var(--muted); font-weight: 750;
+}
+.stTabs [aria-selected="true"] {
+  background: var(--pale); color: var(--blue-dark);
+}
