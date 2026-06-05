@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+artifacts/*.keras
+artifacts/*.h5
+artifacts/*.png
+data/
+
