@@ -60,19 +60,10 @@ data/gtsrb-german-traffic-sign/
 └── Test.csv
 ```
 
-L'erreur `No such file or directory: data/Train.csv` signifie simplement que le
-dataset n'est pas encore présent localement.
-
 ## Lancer l'application
 
-```bash
 pip install -r requirements.txt
 streamlit run app.py
-```
-
-Placez `gtsrb_best.keras`, `metrics.json` et `confusion_matrix.npy` dans
-`artifacts/`. Sans ces artefacts, l'application reste navigable mais ne présente
-aucune prédiction ou métrique fictive.
 
 ## Choix méthodologiques
 
